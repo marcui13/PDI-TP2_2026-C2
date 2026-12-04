@@ -3,9 +3,8 @@
 **Asignatura:** Procesamiento de Imágenes I (`IA 4.4`)  
 **Carrera:** Tecnicatura Universitaria en Inteligencia Artificial (TUIA) — FCEIA — Universidad Nacional de Rosario (UNR)  
 **Año Académico:** 2026 — 2° Cuatrimestre (`2026-C2`)  
-**Integrantes:**
+**Integrante:**
 - **Agustín Marquardt**
-- **Fabián Alvarez**
 
 ---
 

@@ -7,9 +7,8 @@ TRABAJO PRÁCTICO N° 2 - PROCESAMIENTO DE IMÁGENES I (TUIA - FCEIA - UNR)
 PROBLEMA 2: Detección Automática de Patentes y Segmentación de Caracteres
 Imágenes de prueba: img01.png a img12.png (12 escenas vehiculares, 640 x 360 px)
 
-Autores:
+Autor:
     - Agustín Marquardt
-    - Fabián Alvarez
 
 Enunciado:
     Implementar un método para detectar automáticamente la patente en 12 imágenes
