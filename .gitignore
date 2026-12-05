@@ -1,0 +1,17 @@
+# Carpetas de resultados generados
+resultados_problema1/
+resultados_problema2/
+
+# Guías de estudio, defensa y scripts auxiliares de generación
+Guion_Defensa_TP2.md
+Guion_Defensa_TP2.pdf
+Guia_Estudio_Defensa_TP2.md
+Defensa_Oral_TP2_PDI.pdf
+generar_informe_tp2.py
+generar_pdf_defensa_tp2.py
+
+# Archivos de Python / entorno / sistema
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
